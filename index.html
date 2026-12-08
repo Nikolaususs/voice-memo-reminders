@@ -3,36 +3,276 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Voice Memo Reminders – Support</title>
-<link rel="stylesheet" href="style.css">
+<title>Voice Memo Reminders &amp; Notes: say it, it’s set</title>
+<meta name="description" content="Say what to do and when. The reminder is saved by itself, and at the right moment you hear your own recording. For iPhone, iPad, Mac and Apple Watch.">
+<meta name="theme-color" content="#0a0e2c">
+<meta property="og:title" content="Voice Memo Reminders &amp; Notes: say it, it’s set">
+<meta property="og:description" content="Say what to do and when. At the right moment you hear your own recording.">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/png" href="img/favicon-64.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
-<main>
-<h1>Voice Memo Reminders</h1>
-<p class="meta">Say it once, and it will remind you. For iPhone, iPad, Mac and Apple Watch.</p>
+<a class="skip" href="#main">Skip to content</a>
 
-<h2>Support</h2>
-<p>Need help or found a problem? Write to <a href="mailto:en0009@gmail.com">en0009@gmail.com</a>. Please include your device model and iOS version.</p>
+<header class="wrap site-head">
+  <a class="brand" href="./" aria-label="Voice Memo Reminders &amp; Notes, home"><img src="img/icon-192.png" alt="" width="32" height="32"><span>Voice Memo Reminders <span class="nw">&amp; Notes</span></span></a>
+  <nav class="site-nav" aria-label="Site">
+    <a href="support.html">Support</a>
+  </nav>
+</header>
 
-<h2>Common questions</h2>
+<main id="main">
 
-<h3>A reminder did not alert me</h3>
-<p>Open Settings → Notifications → Voice Remind and check that notifications are allowed. If a Focus mode is on, add the app to the allowed list.</p>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Say it.<br>It’s set.</h1>
+      <p class="lede">Press one button and say what to do and when. It’s saved with the time taken from your words, and at the right moment you hear your own voice. Ideas without a time stay as voice notes.</p>
+      <div class="status">
+        <!-- When the app is live, replace this span with the official “Download on the App Store” badge linking to the app. -->
+        <span class="soon">Coming soon to the App Store</span>
+        <p class="platforms">For iPhone, iPad, Mac and Apple Watch</p>
+      </div>
+    </div>
 
-<h3>The app did not pick up the date I said</h3>
-<p>Speech recognition must be allowed in Settings → Privacy &amp; Security → Speech Recognition. Say the time plainly, for example “tomorrow at 9” or “on Friday at 6 pm”. You can always set or change the time in the editor.</p>
+    <figure class="demo" id="demo" aria-label="Example: a spoken sentence becomes a reminder">
+      <div class="wave" aria-hidden="true"></div>
+      <p class="said voice" lang="en">“<span class="tok on">Call</span> <span class="tok on">Mom</span> <span class="tok on when found">tomorrow</span> <span class="tok on when found">at&nbsp;9&nbsp;a.m.</span>”</p>
+      <div class="result" aria-live="polite">
+        <p class="result-title">Call Mom</p>
+        <p class="result-taken"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0l1.6 4.8L14.4 6.4 9.6 8 8 12.8 6.4 8 1.6 6.4 6.4 4.8zM13 10.5l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7z"/></svg>Time taken from your words</p>
+        <p class="chips"><span class="chip" data-day>Tomorrow</span><span class="chip" data-time>9:00 AM</span></p>
+      </div>
+      <div class="langs" role="group" aria-label="Show the example in another language" hidden>
+        <button type="button" data-lang="en" aria-pressed="true">English</button>
+        <button type="button" data-lang="ru" lang="ru" aria-pressed="false">Русский</button>
+        <button type="button" data-lang="es" lang="es" aria-pressed="false">Español</button>
+        <button type="button" data-lang="de" lang="de" aria-pressed="false">Deutsch</button>
+        <button type="button" data-lang="ja" lang="ja" aria-pressed="false">日本語</button>
+      </div>
+      <figcaption class="langs-note">Times are understood in these five languages. Recordings are transcribed to text in many more.</figcaption>
+    </figure>
+  </div>
+</section>
 
-<h3>Place reminders do not fire</h3>
-<p>Arrive-and-leave reminders need location access set to “Always” in Settings → Privacy &amp; Security → Location Services → Voice Remind.</p>
+<section class="band" aria-labelledby="hear">
+  <div class="wrap split">
+    <div>
+      <h2 id="hear">Hear yourself remind you</h2>
+      <p>When it’s time, the alert plays the recording you made, up to 30 seconds. You hear what you meant, in your own words, before you read a thing.</p>
+      <p>Raise iPhone to your ear and only you hear it. Complete or postpone the reminder right from the notification.</p>
+    </div>
+    <figure class="phone">
+      <img src="img/lock-notification.jpg" width="598" height="1300" loading="lazy" alt="iPhone Lock Screen with a reminder notification: Call Mom.">
+      <figcaption class="bubble">
+        <svg class="mini" viewBox="0 0 46 22" width="46" height="22" aria-hidden="true">
+          <defs><linearGradient id="mg" x1="0" x2="1"><stop offset="0" stop-color="#7cf3d6"/><stop offset=".5" stop-color="#59a8ff"/><stop offset="1" stop-color="#8b6cff"/></linearGradient></defs>
+          <g fill="url(#mg)"><rect x="0" y="8" width="3" height="6" rx="1.5"/><rect x="5" y="4" width="3" height="14" rx="1.5"/><rect x="10" y="1" width="3" height="20" rx="1.5"/><rect x="15" y="6" width="3" height="10" rx="1.5"/><rect x="20" y="3" width="3" height="16" rx="1.5"/><rect x="25" y="7" width="3" height="8" rx="1.5"/><rect x="30" y="2" width="3" height="18" rx="1.5"/><rect x="35" y="5" width="3" height="12" rx="1.5"/><rect x="40" y="8" width="3" height="6" rx="1.5"/></g>
+        </svg>
+        <span class="voice">“Call Mom tomorrow at&nbsp;9&nbsp;a.m.”</span>
+      </figcaption>
+    </figure>
+  </div>
+</section>
 
-<h3>My reminders are not on my other device</h3>
-<p>Sign in to the same Apple Account on both devices and make sure iCloud is on for the app in Settings → your name → iCloud.</p>
+<section class="band ways-band" aria-labelledby="press">
+  <div class="wrap split">
+    <div>
+      <h2 id="press">One press, even when iPhone is locked</h2>
+      <p>You don’t open the app, type or pick a time. Recording stops by itself when you go quiet, and a short vibration tells you when it starts and stops.</p>
+    </div>
+    <ul class="ways">
+      <li>
+        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="13" y="4" width="17" height="32" rx="4.5"/><path d="M9.5 10v6" stroke="#7cf3d6" stroke-width="3" stroke-linecap="round"/></svg>
+        <div><b>Action button</b><span>Press it and start talking.</span></div>
+      </li>
+      <li>
+        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="5" width="13" height="13" rx="4"/><rect x="22" y="5" width="13" height="13" rx="6.5"/><rect x="5" y="22" width="13" height="13" rx="4"/><rect x="22" y="22" width="13" height="13" rx="4"/><path d="M28.5 8.5v3.5M26.5 11.5a2 2 0 0 0 4 0" stroke-linecap="round"/></svg>
+        <div><b>Control Center</b><span>Add the Record Voice Reminder control and reach it from anywhere.</span></div>
+      </li>
+      <li>
+        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="17" width="22" height="17" rx="4"/><path d="M14 17v-4a6 6 0 0 1 12 0v4"/></svg>
+        <div><b>Lock Screen</b><span>Tap the button at the bottom, without unlocking.</span></div>
+      </li>
+      <li>
+        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="10" y="9" width="20" height="22" rx="6"/><path d="M14.5 9l1.2-5h8.6l1.2 5M14.5 31l1.2 5h8.6l1.2-5"/><path d="M33 17v5" stroke-linecap="round"/></svg>
+        <div><b>Apple Watch</b><span>Speak into your wrist. The reminder is on your iPhone too.</span></div>
+      </li>
+    </ul>
+  </div>
+</section>
 
-<h3>How do I record from the Lock Screen?</h3>
-<p>Add the “Record Voice Reminder” control to the Lock Screen, Control Center or the Action button. The app’s settings include a step-by-step guide.</p>
+<section class="band" aria-label="Important reminders and place reminders">
+  <div class="wrap pair">
+    <div>
+      <h3>The important ones ring like an alarm</h3>
+      <p>Mark a reminder Important and, on iPhone, it rings like an alarm with Snooze and Stop, even on silent or in a Focus. Everything else arrives as a regular notification.</p>
+      <figure class="phone" style="margin-top:40px">
+        <img src="img/alarm.jpg" width="598" height="1300" loading="lazy" alt="Full-screen alarm: Take your pills, with Snooze and Stop buttons.">
+      </figure>
+    </div>
+    <div>
+      <h3>Remind me when I get there</h3>
+      <p>Pick a place on the map: search for an address, choose a favorite, or use where you are. You’re reminded when you arrive, or when you leave.</p>
+      <figure class="phone" style="margin-top:40px">
+        <img src="img/places.jpg" width="598" height="1300" loading="lazy" alt="Map of Miami Beach with a reminder zone around the gym and the recording “Bring the yoga mat back”.">
+      </figure>
+    </div>
+  </div>
+</section>
 
-<h2>Privacy</h2>
-<p>The app does not collect your data. Read the <a href="privacy.html">Privacy Policy</a>.</p>
+<section class="band" aria-label="Repeats and voice notes">
+  <div class="wrap pair">
+    <div>
+      <h3>Repeats that fit your day</h3>
+      <p>Say <span class="voice said-inline">“Take pills every evening at 8”</span> or <span class="voice said-inline">“Standup every weekday at 9:30 am”</span>, and the repeat is set along with the time.</p>
+      <p>Or choose it yourself: every hour within the hours you pick, daily, weekly, monthly, or your own pattern, like every 2 weeks on Monday and Thursday.</p>
+    </div>
+    <div>
+      <h3>Ideas without a time</h3>
+      <p>Say <span class="voice said-inline">“voice note”</span> and the recording is saved as a note, with no time and no alert. You can pick your own phrase too.</p>
+      <p>Every recording is turned into text, so you can search everything you’ve said.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="everywhere">
+  <div class="wrap">
+    <h2 id="everywhere">On your iPhone, iPad, Mac and Apple Watch</h2>
+    <p>Reminders and notes sync through iCloud, with no account to create. Record a place reminder on your Mac or iPad, and your iPhone and Apple Watch remind you when you get there.</p>
+    <figure class="devices">
+      <div class="stage">
+      <div class="dev dev-mac"><img src="img/mac-map.jpg" width="1600" height="1218" loading="lazy" alt="On Mac: a map of Miami Beach with the gym zone and the recording “Bring the yoga mat back”."></div>
+      <div class="dev dev-ipad"><img src="img/ipad-places.jpg" width="825" height="1100" loading="lazy" alt="On iPad: the Places list with “Bring the yoga mat back” at the gym, open with its recording."></div>
+      <div class="dev dev-phone"><img src="img/places.jpg" width="598" height="1300" loading="lazy" alt="On iPhone: the places map with the gym zone and the same recording."></div>
+      <div class="dev dev-watch"><img src="img/watch-places.jpg" width="416" height="496" loading="lazy" alt="On Apple Watch: Places, with Gym and “Bring the yoga mat back”."></div>
+      </div>
+      <figcaption>The same reminder, “Bring the yoga mat back”, on all four devices.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="band private" aria-labelledby="private">
+  <div class="wrap">
+    <h2 id="private">No account. No tracking.</h2>
+    <p>Your recordings and reminders stay on your devices and in your own iCloud. The app has no ads and no analytics, and the developer never receives your data. <a href="privacy.html">Read the privacy policy</a></p>
+  </div>
+</section>
+
 </main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <span>Voice Memo Reminders &amp; Notes. Requires iOS 26, iPadOS 26, macOS 26 or watchOS 26.</span>
+    <nav aria-label="Footer">
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const EXAMPLES = {
+    en: { quotes: ["“", "”"], sep: " ", title: "Call Mom", day: "Tomorrow", time: "9:00 AM",
+          tokens: [["Call", "keep"], ["Mom", "keep"], ["tomorrow", "when"], ["at 9 a.m.", "when"]] },
+    ru: { quotes: ["«", "»"], sep: " ", title: "Позвонить маме", day: "Tomorrow", time: "9:00 AM",
+          tokens: [["Позвонить", "keep"], ["маме", "keep"], ["завтра", "when"], ["в\u00a09", "when"]] },
+    es: { quotes: ["«", "»"], sep: " ", title: "Llamar a mamá", day: "Tomorrow", time: "9:00 AM",
+          tokens: [["Recuérdame", "drop"], ["llamar", "keep"], ["a", "keep"], ["mamá", "keep"], ["mañana", "when"], ["a\u00a0las\u00a09", "when"]] },
+    de: { quotes: ["„", "“"], sep: " ", title: "Mama anrufen", day: "Tomorrow", time: "9:00 AM",
+          tokens: [["Mama", "keep"], ["morgen", "when"], ["um\u00a09\u00a0Uhr", "when"], ["anrufen", "keep"]] },
+    ja: { quotes: ["「", "」"], sep: "", title: "母に電話", day: "Tomorrow", time: "3:00 PM",
+          tokens: [["明日の", "when"], ["午後3時に", "when"], ["母に", "keep"], ["電話", "keep"]] }
+  };
+
+  const demo = document.getElementById("demo");
+  const wave = demo.querySelector(".wave");
+  const said = demo.querySelector(".said");
+  const result = demo.querySelector(".result");
+  const titleEl = demo.querySelector(".result-title");
+  const dayEl = demo.querySelector("[data-day]");
+  const timeEl = demo.querySelector("[data-time]");
+  const langs = demo.querySelector(".langs");
+  const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  // Waveform bars, coloured along the aurora (mint to sky to violet).
+  const stops = [[124, 243, 214], [89, 168, 255], [139, 108, 255]];
+  const mix = (a, b, t) => a.map((v, i) => Math.round(v + (b[i] - v) * t));
+  const BARS = 44;
+  let seed = 7;
+  const rand = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  for (let i = 0; i < BARS; i++) {
+    const t = i / (BARS - 1);
+    const c = t < 0.5 ? mix(stops[0], stops[1], t * 2) : mix(stops[1], stops[2], (t - 0.5) * 2);
+    const bar = document.createElement("span");
+    const shape = Math.sin(Math.PI * t) * 0.6 + 0.4;
+    bar.style.background = `rgb(${c.join(",")})`;
+    bar.style.setProperty("--peak", (0.25 + rand() * 0.75 * shape).toFixed(2));
+    bar.style.setProperty("--d", (0.35 + rand() * 0.45).toFixed(2) + "s");
+    bar.style.setProperty("--delay", (-rand()).toFixed(2) + "s");
+    wave.appendChild(bar);
+  }
+
+  let timers = [];
+  const later = (ms, fn) => timers.push(setTimeout(fn, ms));
+
+  function play(code) {
+    const ex = EXAMPLES[code];
+    timers.forEach(clearTimeout);
+    timers = [];
+
+    said.lang = code;
+    said.textContent = "";
+    said.append(ex.quotes[0]);
+    const spans = ex.tokens.map(([text, kind], i) => {
+      if (i > 0 && ex.sep) said.append(ex.sep);
+      const s = document.createElement("span");
+      s.className = "tok " + kind;
+      s.textContent = text;
+      said.append(s);
+      return s;
+    });
+    said.append(ex.quotes[1]);
+
+    titleEl.lang = code;
+    const finish = () => {
+      demo.classList.remove("speaking");
+      spans.forEach(s => s.classList.add("on", "found"));
+      titleEl.textContent = ex.title;
+      dayEl.textContent = ex.day;
+      timeEl.textContent = ex.time;
+      result.classList.remove("pending");
+    };
+
+    if (still) { finish(); return; }
+
+    result.classList.add("pending");
+    demo.classList.add("speaking");
+    let at = 250;
+    spans.forEach(s => {
+      later(at, () => s.classList.add("on"));
+      at += 180 + s.textContent.length * 35;
+    });
+    later(at + 350, () => {
+      demo.classList.remove("speaking");
+      spans.forEach(s => s.classList.add("found"));
+    });
+    later(at + 950, finish);
+  }
+
+  langs.hidden = false;
+  langs.addEventListener("click", e => {
+    const btn = e.target.closest("button[data-lang]");
+    if (!btn) return;
+    langs.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", String(b === btn)));
+    play(btn.dataset.lang);
+  });
+
+  play("en");
+})();
+</script>
 </body>
 </html>
