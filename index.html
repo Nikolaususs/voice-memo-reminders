@@ -11,7 +11,7 @@
 <meta property="og:type" content="website">
 <link rel="icon" type="image/png" href="img/favicon-64.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -109,14 +109,14 @@
     <div>
       <h3>The important ones ring like an alarm</h3>
       <p>Mark a reminder Important and, on iPhone, it rings like an alarm with Snooze and Stop, even on silent or in a Focus. Everything else arrives as a regular notification.</p>
-      <figure class="phone" style="margin-top:40px">
+      <figure class="phone">
         <img src="img/alarm.jpg" width="598" height="1300" loading="lazy" alt="Full-screen alarm: Take your pills, with Snooze and Stop buttons.">
       </figure>
     </div>
     <div>
       <h3>Remind me when I get there</h3>
       <p>Pick a place on the map: search for an address, choose a favorite, or use where you are. You’re reminded when you arrive, or when you leave.</p>
-      <figure class="phone" style="margin-top:40px">
+      <figure class="phone">
         <img src="img/places.jpg" width="598" height="1300" loading="lazy" alt="Map of Miami Beach with a reminder zone around the gym and the recording “Bring the yoga mat back”.">
       </figure>
     </div>
@@ -129,13 +129,54 @@
       <h3>Repeats that fit your day</h3>
       <p>Say <span class="voice said-inline">“Take pills every evening at 8”</span> or <span class="voice said-inline">“Standup every weekday at 9:30 am”</span>, and the repeat is set along with the time.</p>
       <p>Or choose it yourself: every hour within the hours you pick, daily, weekly, monthly, or your own pattern, like every 2 weeks on Monday and Thursday.</p>
+      <figure class="phone">
+        <img src="img/repeating.jpg" width="598" height="1299" loading="lazy" alt="The Repeating list: Stretch and drink some water every hour from 9 AM to 6 PM, Take vitamins on weekdays, Water the plants every 2 weeks on Monday and Thursday.">
+      </figure>
     </div>
     <div>
       <h3>Ideas without a time</h3>
       <p>Say <span class="voice said-inline">“voice note”</span> and the recording is saved as a note, with no time and no alert. You can pick your own phrase too.</p>
       <p>Every recording is turned into text, so you can search everything you’ve said.</p>
+      <figure class="phone">
+        <img src="img/notes.jpg" width="598" height="1299" loading="lazy" alt="The Notes list: Ask the landlord about the parking spot, Book from the podcast, Gift idea for Anna.">
+      </figure>
     </div>
   </div>
+</section>
+
+<section class="band look" aria-labelledby="look">
+  <div class="wrap look-head">
+    <div>
+      <h2 id="look">A closer look</h2>
+      <p>Everything you’ve recorded is in one list, with today and tomorrow up front. Open a reminder to listen to it, read it or change it.</p>
+    </div>
+    <div class="look-nav" hidden>
+      <button type="button" data-look="-1" aria-label="Previous screens" aria-controls="screens"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 4 6.5 10l6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <button type="button" data-look="1" aria-label="Next screens" aria-controls="screens"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m7.5 4 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </div>
+  </div>
+  <ul class="strip" id="screens" tabindex="0" aria-label="Screens from the app on iPhone, iPad and Mac">
+    <li class="shot shot-phone">
+      <div class="stand"><div class="frame"><img src="img/first-run.jpg" width="598" height="1299" loading="lazy" alt="First run: Here’s your reminder. Call Mom, time taken from your words, Nov 16, 2026 at 9:00 AM."></div></div>
+      <p class="shot-cap"><b>iPhone</b>The first minute is a real try: say a reminder and see the time taken from your words.</p>
+    </li>
+    <li class="shot shot-phone">
+      <div class="stand"><div class="frame"><img src="img/list-saved.jpg" width="598" height="1299" loading="lazy" alt="Today and tomorrow in one list, with the banner “Reminder set, Tomorrow, 9:00 AM” and an Edit button."></div></div>
+      <p class="shot-cap"><b>iPhone</b>Right after you speak, a banner says when it’s set, with Edit at hand.</p>
+    </li>
+    <li class="shot shot-ipad">
+      <div class="stand"><div class="frame"><img src="img/ipad-detail.jpg" width="825" height="1100" loading="lazy" alt="On iPad: the Today list beside an open reminder with its recording, transcript “Take your pills” and schedule."></div></div>
+      <p class="shot-cap"><b>iPad</b>Open a reminder to play it back, read what you said and see when it’s due.</p>
+    </li>
+    <li class="shot shot-ipad">
+      <div class="stand"><div class="frame"><img src="img/ipad-editor.jpg" width="825" height="1100" loading="lazy" alt="On iPad: Edit Reminder with quick buttons +15 min, +1 hour, This evening, Tomorrow 9:00, a calendar, Repeat and Important."></div></div>
+      <p class="shot-cap"><b>iPad</b>Change the time with a tap: +15 min, +1 hour, This evening, Tomorrow 9:00, or any day on the calendar.</p>
+    </li>
+    <li class="shot shot-mac">
+      <div class="stand"><div class="frame"><img src="img/mac-today.jpg" width="1500" height="1143" loading="lazy" alt="On Mac: a sidebar with Today, Notes, All Reminders, Places, Repeating and Completed, the Today list, and an open reminder."></div></div>
+      <p class="shot-cap"><b>Mac</b>Every list in the sidebar. Rows can show the title, two lines or the whole transcript.</p>
+    </li>
+  </ul>
 </section>
 
 <section class="band" aria-labelledby="everywhere">
@@ -272,6 +313,30 @@
   });
 
   play("en");
+})();
+
+(() => {
+  // A closer look: arrows for the strip of screens (it also scrolls by touch, trackpad and keys).
+  const strip = document.getElementById("screens");
+  const nav = document.querySelector(".look-nav");
+  if (!strip || !nav) return;
+  const [prev, next] = nav.querySelectorAll("button");
+  const update = () => {
+    const max = strip.scrollWidth - strip.clientWidth - 2;
+    nav.hidden = max <= 0;
+    prev.disabled = strip.scrollLeft <= 2;
+    next.disabled = strip.scrollLeft >= max;
+  };
+  nav.addEventListener("click", e => {
+    const btn = e.target.closest("button[data-look]");
+    if (!btn) return;
+    const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    strip.scrollBy({ left: Number(btn.dataset.look) * strip.clientWidth * 0.8, behavior: still ? "auto" : "smooth" });
+  });
+  strip.addEventListener("scroll", update, { passive: true });
+  addEventListener("resize", update);
+  addEventListener("load", update);
+  update();
 })();
 </script>
 </body>
