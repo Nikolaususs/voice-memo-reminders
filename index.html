@@ -47,12 +47,11 @@
       </div>
       <div class="langs" role="group" aria-label="Show the example in another language" hidden>
         <button type="button" data-lang="en" aria-pressed="true">English</button>
-        <button type="button" data-lang="ru" lang="ru" aria-pressed="false">Русский</button>
         <button type="button" data-lang="es" lang="es" aria-pressed="false">Español</button>
         <button type="button" data-lang="de" lang="de" aria-pressed="false">Deutsch</button>
         <button type="button" data-lang="ja" lang="ja" aria-pressed="false">日本語</button>
       </div>
-      <figcaption class="langs-note">Times are understood in these five languages. Recordings are transcribed to text in many more.</figcaption>
+      <figcaption class="langs-note">Times are understood in these languages. Recordings are transcribed to text in many more.</figcaption>
     </figure>
   </div>
 </section>
@@ -158,7 +157,7 @@
   <ul class="strip" id="screens" tabindex="0" aria-label="Screens from the app on iPhone, iPad and Mac">
     <li class="shot shot-phone">
       <div class="stand"><div class="frame"><img src="img/first-run.jpg" width="598" height="1299" loading="lazy" alt="First run: Here’s your reminder. Call Mom, time taken from your words, Nov 16, 2026 at 9:00 AM."></div></div>
-      <p class="shot-cap"><b>iPhone</b>The first minute is a real try: say a reminder and see the time taken from your words.</p>
+      <p class="shot-cap"><b>iPhone</b><span class="voice said-inline">“Call Mom tomorrow at 9&nbsp;a.m.”</span> becomes a reminder: what to do, with the date and time taken from your words.</p>
     </li>
     <li class="shot shot-phone">
       <div class="stand"><div class="frame"><img src="img/list-saved.jpg" width="598" height="1299" loading="lazy" alt="Today and tomorrow in one list, with the banner “Reminder set, Tomorrow, 9:00 AM” and an Edit button."></div></div>
@@ -219,8 +218,6 @@
   const EXAMPLES = {
     en: { quotes: ["“", "”"], sep: " ", title: "Call Mom", day: "Tomorrow", time: "9:00 AM",
           tokens: [["Call", "keep"], ["Mom", "keep"], ["tomorrow", "when"], ["at 9 a.m.", "when"]] },
-    ru: { quotes: ["«", "»"], sep: " ", title: "Позвонить маме", day: "Tomorrow", time: "9:00 AM",
-          tokens: [["Позвонить", "keep"], ["маме", "keep"], ["завтра", "when"], ["в\u00a09", "when"]] },
     es: { quotes: ["«", "»"], sep: " ", title: "Llamar a mamá", day: "Tomorrow", time: "9:00 AM",
           tokens: [["Recuérdame", "drop"], ["llamar", "keep"], ["a", "keep"], ["mamá", "keep"], ["mañana", "when"], ["a\u00a0las\u00a09", "when"]] },
     de: { quotes: ["„", "“"], sep: " ", title: "Mama anrufen", day: "Tomorrow", time: "9:00 AM",
