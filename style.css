@@ -541,6 +541,29 @@ a:hover { color: var(--ink); }
 }
 .shot-mac img { height: min(var(--h) * 0.86, (100vw - 2 * var(--gutter)) * 0.762); }
 
+/* Apple Watch: a small case on its band, standing on the same line */
+.shot-watch { grid-template-columns: calc(var(--h) * 0.5); }
+.shot-watch .stand { isolation: isolate; justify-content: center; padding-bottom: calc(var(--h) * 0.12); box-sizing: border-box; }
+.shot-watch .frame {
+  position: relative;
+  padding: calc(var(--h) * 0.018);
+  border-radius: calc(var(--h) * 0.07);
+  background: linear-gradient(150deg, #43465a, #121319 55%, #2a2d39);
+  box-shadow: inset 0 0 0 1.5px #55586a, 0 30px 70px rgba(0, 0, 0, 0.5);
+}
+.shot-watch img { height: calc(var(--h) * 0.4); border-radius: calc(var(--h) * 0.05); }
+.shot-watch .frame::before, .shot-watch .frame::after {
+  /* the band, above and below the case */
+  content: "";
+  position: absolute;
+  left: 14%; right: 14%;
+  height: calc(var(--h) * 0.12);
+  background: #1d2030;
+  z-index: -1;
+}
+.shot-watch .frame::before { bottom: 96%; border-radius: 14px 14px 0 0; }
+.shot-watch .frame::after { top: 96%; border-radius: 0 0 14px 14px; }
+
 .band .shot-cap {
   margin: 22px 0 0;
   font-size: 15px;
